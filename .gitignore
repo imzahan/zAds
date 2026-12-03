@@ -1,0 +1,43 @@
+# Internal planning, prompts, and agent files (strictly excluded from Git)
+docs/*.md
+PROMPT.md
+MEMORY.md
+memory.md
+*.memory.md
+*PERMANENT_LAW*.md
+*INTERNAL_LAW*.md
+.gemini/
+.claude/
+.antigravity/
+.system_generated/
+brain/
+scratch/
+tmp/
+temp/
+
+# Logs & transcripts
+*.jsonl
+*.log
+logs/
+chat_history*
+
+# Secrets, keys & environment
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+credentials.json
+*_secret*
+*_token*
+
+# Build, browser cache & Python artifacts
+_metadata/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+node_modules/
+*.zip

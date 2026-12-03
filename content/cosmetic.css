@@ -1,0 +1,20 @@
+/* zAds — YouTube Cosmetic Ad Hider */
+ytd-ad-slot-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-display-ad-renderer,
+ytd-companion-slot-renderer,
+ytd-action-companion-ad-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-banner-promo-renderer,
+ytd-statement-banner-renderer,
+ytm-promoted-sparkles-web-renderer,
+.video-ads,
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+#player-ads,
+#masthead-ad {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  min-height: 0 !important;
+}

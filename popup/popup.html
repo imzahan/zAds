@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zAds</title>
+  <link rel="icon" href="../icons/favicon.ico" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="zAds Logo" class="brand-logo" />
+        <div>
+          <h1 class="brand-title">zAds</h1>
+          <span class="brand-sub">MV3 &bull; YouTube Ad-Free</span>
+        </div>
+      </div>
+      <span id="site-pill" class="site-pill" title="Current Site">...</span>
+    </header>
+
+    <section class="card shield-card">
+      <button id="shield-toggle" class="shield-btn active" type="button" aria-label="Toggle Protection">
+        <svg class="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          <path id="shield-check" d="M9 12l2 2 4-4" />
+        </svg>
+      </button>
+      <div id="status-label" class="status-label active">Protected</div>
+      <div id="status-hint" class="status-hint">Blocking ads &amp; trackers on this site</div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="card stat-card">
+        <div class="stat-value" id="tab-blocked">0</div>
+        <div class="stat-label">Blocked on Page</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-value" id="total-blocked">0</div>
+        <div class="stat-label">Total Blocked</div>
+      </div>
+    </section>
+
+    <section class="card sync-card">
+      <div class="sync-row">
+        <span class="sync-key">Active Rules</span>
+        <span id="rules-badge" class="rules-badge">113,567+ Static</span>
+      </div>
+      <div class="sync-row">
+        <span class="sync-key">Last Sync</span>
+        <span id="last-sync" class="sync-val">Never</span>
+      </div>
+      <button id="sync-btn" class="sync-btn" type="button">
+        <span class="spinner" id="sync-spinner" hidden></span>
+        <span id="sync-btn-text">Update Filters Now</span>
+      </button>
+    </section>
+
+    <div id="toast" class="toast" hidden>Filters updated!</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
